@@ -1,6 +1,6 @@
-<img src="icons/128.png" width="96" alt="ResearchTabs のアイコン">
-
 # ResearchTabs
+
+![ResearchTabs の見出しの絵: タブの形の札の束を、紙ばさみで一覧の紙に留める](docs/hero.png)
 
 調べ物で開いたタブを、出典の一覧(Markdown)にまとめる Chrome 拡張です。できた一覧はクリップボードにコピーするか、Obsidian の新しいノートにします。
 
